@@ -1,0 +1,20 @@
+# Only explicitly reviewed public materials are eligible for Git tracking.
+# Review new files before adding their exact paths below.
+*
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/COPYRIGHT.md
+!/PRIVACY_POLICY.md
+!/USER_AGREEMENT.md
+!/SUPPORT.md
+!/docs/
+!/docs/FEATURES.md
+!/docs/QUICKSTART.md
+!/docs/MAGPIE.md
+!/docs/FAQ.md
+!/docs/DOWNLOADS.md
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/bug_report.md
+!/.github/ISSUE_TEMPLATE/feature_request.md
