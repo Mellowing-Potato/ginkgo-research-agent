@@ -28,7 +28,7 @@ Magpie 连接使用单独的两步操作：“保存连接”保存地址，选�
 
 ## Magpie 是否内置在清禾中
 
-当前接入为外置连接（已在 `0.1.3` 2026-11-23 macOS 发布构建中提供）。需要您自行安装、启动和配置 Magpie；清禾不会为这项接入自动安装、升级或启动它。原有第三方直连和本地模型入口继续保留。操作方式见 [Magpie 使用说明](MAGPIE.md)。
+当前接入为外置连接（已在 `0.1.3` 最新发布构建中提供）。需要您自行安装、启动和配置 Magpie；清禾不会为这项接入自动安装、升级或启动它。原有第三方直连和本地模型入口继续保留。操作方式见 [Magpie 使用说明](MAGPIE.md)。
 
 ## 使用 Magpie 是否等于免费或离线推理
 
@@ -44,7 +44,7 @@ Magpie 连接使用单独的两步操作：“保存连接”保存地址，选�
 
 ## 如何获取正式安装包
 
-正式闭源安装包通过本资料库的 [GitHub Releases](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/tag/v0.1.3) 附件分发，当前已提供 `v0.1.3` macOS（Apple 芯片 / Intel 芯片）双架构签名公证版本，Windows 安装包将另行补充；具体文件名与 SHA-256 校验值见[下载说明](DOWNLOADS.md)。请勿把 GitHub 自动生成的 `Source code` 压缩包当作桌面安装包。
+正式闭源安装包通过本资料库的 [GitHub Releases](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/tag/v0.1.3) 附件分发，当前已提供 `v0.1.3` 的 **macOS（Apple 芯片 / Intel 芯片，已签名公证）** 与 **Windows x64（未签名）** 安装包；具体文件名、SHA-256 校验值与 Windows SmartScreen 说明见[下载说明](DOWNLOADS.md)。请勿把 GitHub 自动生成的 `Source code` 压缩包当作桌面安装包。
 
 ## 卸载是否会删除全部资料
 
