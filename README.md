@@ -1,12 +1,12 @@
-# 清禾可研 ScholarClue — 面向医学研究者的本地优先科研工作台
+# 银杏可研 ScholarClue — 面向医学研究者的本地优先科研工作台
 
 > **Medical Research Desktop Workbench · Local-First · Free & No Login Required**  
-> **官方网站**：[scholarclue.com](https://scholarclue.com/)（[关于清禾可研](https://scholarclue.com/about.html)）｜**正式安装包**：[GitHub Releases (v0.1.3)](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/tag/v0.1.3)｜**支持平台**：macOS（Apple Silicon / Intel）& Windows x64
+> **官方网站**：[scholarclue.com](https://scholarclue.com/)（[关于银杏可研](https://scholarclue.com/about.html)）｜**正式安装包**：[GitHub Releases (v0.1.4)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.4)｜**支持平台**：macOS（Apple Silicon `arm64`）& Windows `x64`（Intel Mac 可继续使用 `v0.1.3`）
 
-**清禾可研**（英文品牌名：**ScholarClue**）是由四川孟德智达智能科技有限公司推出的**医学科研桌面工作台**，围绕课题将 **PubMed / Semantic Scholar 文献检索、影响因子/JCR 指标查询、本地 PDF 阅读、课题资料管理、本机 R 语言统计分析与论文辅助写作**整合在同一个桌面工作空间中。
+**银杏可研**（原名：清禾可研；英文品牌名：**ScholarClue**）是由四川孟德智达智能科技有限公司推出的**医学科研桌面工作台**，围绕课题将 **PubMed / Semantic Scholar 文献检索、影响因子/JCR 指标查询、本地 PDF 阅读、课题资料管理、本机 R 语言统计分析与论文辅助写作**整合在同一个桌面工作空间中。
 
-- **品牌消歧说明**：清禾可研（ScholarClue）是服务于医学与生物医学研究者的桌面科研软件，**不是**工程可行性研究报告（工程可研）编制机构，也不提供投资立项咨询服务。
-- **免费与分发边界**：桌面软件本体**免费使用、免注册登录清禾账号、源码闭源**；AI 功能由用户自行连接第三方云端模型、本机 Magpie 模型网关或本地部署模型（第三方服务可能按各自规则收费）。本资料库提供公开使用指南、科研工作流说明、问题反馈与正式安装包（Releases 附件），不包含应用源码。
+- **品牌更名与消歧说明**：自 `v0.1.4` 起，产品中文名由“清禾可研”正式升级为**银杏可研**（英文名保持 **ScholarClue**，老用户升级后原有本机项目与数据完整保留）。银杏可研是服务于医学与生物医学研究者的桌面科研软件，**不是**工程可行性研究报告（工程可研）编制机构，也不提供投资立项咨询服务。
+- **免费与分发边界**：桌面软件本体**免费使用、免注册登录、源码闭源**；AI 功能由用户自行连接第三方云端模型、本机 Magpie 模型网关或本地部署模型（第三方服务可能按各自规则收费）。本资料库提供公开使用指南、科研工作流说明、问题反馈与正式安装包（Releases 附件），不包含应用源码。
 
 ---
 
@@ -18,7 +18,7 @@
 2. **AI 结果难核验、统计过程难复现**：在通用网页聊天框里直接粘贴数据让模型“给一段结果文字”，容易出现引用幻觉、数值与实际分析表对不上、修改分组字段或脚本后仍误用旧结果表等科研风险。
 3. **课题资料分散，数据去向不透明**：未发表稿件、阅读笔记、原始表格分散在不同云端账号中，难以统一保管、备份与控制访问边界。
 
-清禾可研（ScholarClue）围绕 **“一个课题，一个连续的工作台”** 设计，采用**本地优先（Local-First）**桌面架构，让研究资料留在自己的电脑上，将零散环节串成可核对、可追溯的连续工作流：
+银杏可研（ScholarClue）围绕 **“一个课题，一个连续的工作台”** 设计，采用**本地优先（Local-First）**桌面架构，让研究资料留在自己的电脑上，将零散环节串成可核对、可追溯的连续工作流：
 
 ```mermaid
 flowchart LR
@@ -34,27 +34,27 @@ flowchart LR
 
 ### 场景 1：临床队列基线表（Table 1）与组间比较（可复现、防偏离）
 - **常见难题**：清洗完 `.xlsx` / `.csv` 数据后，每次调整分组变量、剔除缺失值或修改统计方法，都担心正文里的均数/中位数、P 值和图表不再对应最新脚本。
-- **在清禾中的工作流**：
-  1. 直接导入 `.csv` / `.tsv` / `.xlsx` 数据文件，预览字段结构并选择统计方法、配置分组与指标；
+- **在银杏可研中的工作流**：
+  1. 直接拖拽或导入 `.csv` / `.tsv` / `.txt` 等数据文件，预览字段结构并选择统计方法、配置分组与指标；
   2. 生成 R 脚本后经预检与人工批准，在**本机 R 环境**真实执行并输出表格与图表（如 `baseline_table.csv`、箱线图等）；
   3. 在结果页首屏直接浏览主表与图表（支持“展宽查看”与窄窗阅读），系统独立标示**运行来源（本次运行 / 历史运行）**、**执行结局**与**配置/脚本偏离原因**，支持一键按原始快照与原脚本重新审批复现；
-  4. 点击“加入写作”时保留产物来源与数值溯源，可定位回 R 输出 CSV 具体单元格及片段哈希；即使未连接 AI 模型，也可按本机规则生成产物说明与图注模板（明确标注“本地规则整理 · 待人工核对”）。
+  4. 支持一键带入论文写作并保留产物来源与数值溯源，可定位回 R 输出 CSV 具体单元格；即使未连接 AI 模型，也可按本机规则生成产物说明与图注模板（明确标注“本地规则整理 · 待人工核对”）。
 
 ### 场景 2：开题调研、文献筛选与本地 PDF 边读边写
 - **常见难题**：查完 PubMed 还要手动查期刊影响因子和分区，下载 PDF 后在阅读器、笔记软件和写作软件间来回切换。
-- **在清禾中的工作流**：
+- **在银杏可研中的工作流**：
   1. 在工作台内检索 PubMed 与 Semantic Scholar，查看题录、摘要与可用全文线索，并结合 EasyScholar 在线期刊指标（JIF / JCR / SJR，查询结果缓存在本机）辅助筛选；
-  2. 将重点文献收藏归入对应课题项目，在应用中间主区直接阅读本地 PDF；
+  2. 将重点文献收藏归入对应课题项目，在应用中间主区直接阅读本地 PDF 并并排记录笔记；
   3. 无论在研究对话主页还是论文写作右侧通用对话栏，都可以结合当前文献、选中片段或项目材料开展讨论、提炼研究方法与局限，不必反复切换页面。
 
 ### 场景 3：按预算与隐私需求自由组合三类 AI 模型
-不同研究阶段对模型能力、费用和数据边界的需求不同，清禾不绑定单一供应商，支持在 **设置 → AI 与模型** 自由切换三类来源：
+不同研究阶段对模型能力、费用和数据边界的需求不同，银杏可研不绑定单一供应商，支持在 **设置 → AI 与模型** 自由切换三类来源：
 
 | 模型接入路径 | 典型适用场景 | 费用与数据边界 |
 | --- | --- | --- |
-| **第三方云端 API（BYOK）**<br/>OpenAI、DeepSeek、Anthropic、千问（含阿里云百炼 Token Plan）、智谱 GLM、Kimi、Google 等 | 复杂文献梳理、英文润色、方法讨论与多步骤任务编排 | 清禾不收费；按您自己账号与供应商规则计费。任务所需上下文会发送至所配置的服务地址。 |
-| **外置本机 Magpie 模型网关**<br/>连接用户自行安装启动的本机 Magpie | 已在 Magpie 中统一管理多模型目录与路由，希望在清禾中直接复用 | 清禾不收费；清禾仅连接本机回环地址的 Magpie，但实际推理可能由 Magpie 转发至云端上游，费用与隐私以实际路由的上游服务为准。 |
-| **本地部署模型**<br/>Ollama、LM Studio、llama.cpp | 希望模型推理在本机显卡/内存完成、不经云端推理 API | 清禾不收费，消耗本机算力。仅模型推理在本地运行，不代表文献检索、期刊指标查询等联网功能自动关闭。 |
+| **第三方云端 API（BYOK）**<br/>OpenAI、DeepSeek、Anthropic、千问（含阿里云百炼 Token Plan）、智谱 GLM、Kimi、Google 等 | 复杂文献梳理、英文润色、方法讨论与多步骤任务编排 | 软件本身不收费；按您自己账号与供应商规则计费。任务所需上下文会发送至所配置的服务地址。 |
+| **外置本机 Magpie 模型网关**<br/>连接用户自行安装启动的本机 Magpie | 已在 Magpie 中统一管理多模型目录与路由，希望在工作台中直接复用 | 软件本身不收费；桌面端仅连接本机地址的 Magpie，但实际推理可能由 Magpie 转发至云端上游，费用与隐私以实际路由的上游服务为准。 |
+| **本地部署模型**<br/>Ollama、LM Studio、llama.cpp | 希望模型推理在本机显卡/内存完成、不经云端推理 API | 软件本身不收费，消耗本机算力。仅模型推理在本地运行，不代表文献检索、期刊指标查询等联网功能自动关闭。 |
 
 > 详细配置方式见 [上手指南](docs/QUICKSTART.md) 与 [Magpie 使用说明](docs/MAGPIE.md)。
 
@@ -65,29 +65,27 @@ flowchart LR
 
 ---
 
-## 三、下载与安装（v0.1.3）
+## 三、下载与安装（v0.1.4）
 
-请从本资料库的 **[GitHub Releases (v0.1.3)](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/tag/v0.1.3)** 下载对应系统的正式安装包。
+请从本资料库的 **[GitHub Releases (v0.1.4)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.4)** 下载对应系统的正式安装包。
 
-> **注意**：GitHub 自动生成的 `Source code (zip / tar.gz)` 只包含本资料库的说明文档，**不是**清禾可研桌面安装包。如您此前已安装早期 `0.1.3` 构建，由于本次更新沿用 `0.1.3` 版本号，应用内不会弹出升级提示，请直接下载下方最新安装包覆盖安装并核对 SHA-256。
+> **注意**：GitHub 自动生成的 `Source code (zip / tar.gz)` 只包含本资料库的说明文档，**不是**银杏可研桌面安装包。Intel 芯片 Mac（`x64`）用户可继续使用 [v0.1.3](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.3) 中的 `qinghe-0.1.3-mac-x64.dmg`。
 
 | 平台与芯片 | 适用系统 | 安装包文件名 | 字节数 | 签名状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
-| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `qinghe-0.1.3-mac-arm64.dmg` | `248,533,321` | Developer ID 签名 + Apple 公证 | [下载 macOS arm64](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/download/v0.1.3/qinghe-0.1.3-mac-arm64.dmg) |
-| **macOS Intel 芯片（`x64`）** | Intel Mac，macOS 12.0+ | `qinghe-0.1.3-mac-x64.dmg` | `255,800,279` | Developer ID 签名 + Apple 公证 | [下载 macOS Intel](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/download/v0.1.3/qinghe-0.1.3-mac-x64.dmg) |
-| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `qinghe-0.1.3-win-x64.exe` | `213,289,205` | 未做 Windows 代码签名（见下方说明） | [下载 Windows x64](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/download/v0.1.3/qinghe-0.1.3-win-x64.exe) |
+| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.4-mac-arm64.dmg` | `249,302,787` | Developer ID 签名 + Apple 公证 | [下载 macOS arm64](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.4/ginkgo-0.1.4-mac-arm64.dmg) |
+| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `ginkgo-0.1.4-win-x64.exe` | `213,452,628` | 未做 Windows 代码签名（见下方说明） | [下载 Windows x64](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.4/ginkgo-0.1.4-win-x64.exe) |
 
 ### 文件校验（SHA-256）
 
-Releases 附件同时提供 `SHA256SUMS-mac-0.1.3.txt` 与 `qinghe-0.1.3-win-x64.exe.sha256`，安装前建议核对完整性：
+Releases 附件同时提供 `ginkgo-0.1.4-mac-arm64.dmg.sha256` 与 `ginkgo-0.1.4-win-x64.exe.sha256`，安装前建议核对完整性：
 
 ```text
-3339bd00fa34b7a4fbb6314bbb0c7644b63b47a8633cdedd5f6882881097b242  qinghe-0.1.3-mac-arm64.dmg
-c8566f0e92be275892c2f545d215f3b50639eb718d0314fb8f4070970217e5ca  qinghe-0.1.3-mac-x64.dmg
-25d985adca22e562492ecce05950f490ef6e2428a5faccd7dc145f8bdfdad3e0  qinghe-0.1.3-win-x64.exe
+999ef75498162299eb8d91e4889c81e139c86d73cca76d1d1f78f304e4465b9e  ginkgo-0.1.4-mac-arm64.dmg
+f8abaaccf38cfd042264138296b0323273f91678606559c633385f355cb06461  ginkgo-0.1.4-win-x64.exe
 ```
 
-> **Windows 安装提醒**：当前 `qinghe-0.1.3-win-x64.exe` 未做 Windows 代码签名，下载或安装时系统可能显示 Edge 提醒或 SmartScreen“Windows 已保护你的电脑 / 未知发布者”提示。请先确认文件来自本仓库 Releases 且 SHA-256 校验一致，再按需放行安装；完整校验与安装指引见 [下载说明](docs/DOWNLOADS.md)。
+> **Windows 安装提醒**：当前 `ginkgo-0.1.4-win-x64.exe` 未做 Windows 代码签名，下载或安装时系统可能显示 Edge 提醒或 SmartScreen“Windows 已保护你的电脑 / 未知发布者”提示。请先确认文件来自本仓库 Releases 且 SHA-256 校验一致，再按需放行安装；完整校验与安装指引见 [下载说明](docs/DOWNLOADS.md)。
 
 ---
 
@@ -99,8 +97,8 @@ c8566f0e92be275892c2f545d215f3b50639eb718d0314fb8f4070970217e5ca  qinghe-0.1.3-m
 - 已有第三方模型 API Key、本机 Magpie 或 Ollama / LM Studio 等本地模型环境的用户。
 
 ### 我们坚持坦诚说明的能力边界
-- **软件本体免费 ≠ 外部模型免费**：桌面软件免费使用、无需清禾账号，也无积分充值入口；第三方云端模型与外部服务按各自服务商规则计费。
-- **本机优先 ≠ 全软件断网离线**：项目、对话、草稿与分析产物主要保存在本机，不提供清禾云端科研资料同步；但文献检索、期刊指标查询、云端模型请求、外部连接器及可关闭的版本检查仍会联网，详见 [隐私政策](PRIVACY_POLICY.md)。
+- **软件本体免费 ≠ 外部模型免费**：桌面软件免费使用、无需平台账号，也无积分充值入口；第三方云端模型与外部服务按各自服务商规则计费。
+- **本机优先 ≠ 全软件断网离线**：项目、对话、草稿与分析产物主要保存在本机，不提供云端科研资料同步；但文献检索、期刊指标查询、云端模型请求、外部连接器及可关闭的版本检查仍会联网，详见 [隐私政策](PRIVACY_POLICY.md)。
 - **科研辅助 ≠ 学术背书或医疗诊断**：AI 可能产生错误引用、统计解释偏差或代码错误；本机规则生成的说明与图注模板同样需要人工核对。研究设计、数据质量、统计结论、论文定稿及任何临床决策均须由具备相应资格的研究者或专业人员依法独立判断。
 
 ---
@@ -108,15 +106,15 @@ c8566f0e92be275892c2f545d215f3b50639eb718d0314fb8f4070970217e5ca  qinghe-0.1.3-m
 ## 五、常见问题快览（FAQ）
 
 <details>
-<summary><strong>1. 清禾可研（ScholarClue）是做工程可研报告的吗？</strong></summary>
+<summary><strong>1. 银杏可研（ScholarClue）是做工程可研报告的吗？它和“清禾可研”是什么关系？</strong></summary>
 
-不是。“清禾可研”是医学科研桌面软件的中文品牌名，英文名为 **ScholarClue**（官网 [scholarclue.com](https://scholarclue.com/)），服务于医学文献阅读、课题资料管理、本机 R 统计分析与学术论文辅助写作，不提供工程可行性研究报告编制或投资立项咨询服务。
+不是。**银杏可研**（原名：清禾可研）是医学科研桌面软件的中文品牌名，英文名为 **ScholarClue**（官网 [scholarclue.com](https://scholarclue.com/)），服务于医学文献阅读、课题资料管理、本机 R 统计分析与学术论文辅助写作，不提供工程可行性研究报告编制或投资立项咨询服务。老用户升级至 `v0.1.4` 后，本机研究资料与配置保持兼容。
 </details>
 
 <details>
 <summary><strong>2. 桌面软件免费吗？开源吗？需要登录账号吗？</strong></summary>
 
-桌面软件本体**免费使用、源码闭源、免注册登录清禾账号**。您无需购买清禾积分或订阅套餐；使用 AI 对话时自行配置第三方 API、本机 Magpie 或本地部署模型即可。详见 [使用与版权说明](COPYRIGHT.md) 与 [用户协议](USER_AGREEMENT.md)。
+桌面软件本体**免费使用、源码闭源、免注册登录**。您无需购买积分或订阅套餐；使用 AI 对话时自行配置第三方 API、本机 Magpie 或本地部署模型即可。详见 [使用与版权说明](COPYRIGHT.md) 与 [用户协议](USER_AGREEMENT.md)。
 </details>
 
 <details>
@@ -132,9 +130,9 @@ R 分析调用您电脑上安装的本机 R 环境执行脚本（可在应用内
 </details>
 
 <details>
-<summary><strong>5. 以前装过 0.1.3，如何升级到最新 0.1.3 构建？</strong></summary>
+<summary><strong>5. 如何从旧版清禾可研（0.1.3）平滑升级到银杏可研（0.1.4）？</strong></summary>
 
-本次功能更新（含 Magpie 接入、R 分析结果页重构与免费版收口）沿用了版本号 `0.1.3`，因此旧版 `0.1.3` 不会弹出应用内更新提示。请先在 **设置 → 数据管理** 备份现有工作区，再直接从 [Releases v0.1.3](https://github.com/Mellowing-Potato/medical-qinghe-research/releases/tag/v0.1.3) 下载对应系统安装包覆盖安装，并对照上方 SHA-256 校验。
+请先在旧版应用内 **设置 → 数据管理** 备份现有工作区，再直接从 [Releases v0.1.4](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.4) 下载对应系统安装包覆盖安装。macOS 用户拖入 `Applications` 后可删除旧的“清禾可研.app”图标，本机研究资料与项目记录会自动继承。
 </details>
 
 更多问答请查看完整 [常见问题](docs/FAQ.md)。
@@ -145,7 +143,7 @@ R 分析调用您电脑上安装的本机 R 环境执行脚本（可在应用内
 
 | 文档 | 内容说明 |
 | --- | --- |
-| [下载说明](docs/DOWNLOADS.md) | macOS（arm64 / x64）与 Windows x64 安装包说明、SHA-256 核对命令与 SmartScreen 提示说明 |
+| [下载说明](docs/DOWNLOADS.md) | macOS（arm64）与 Windows x64 安装包说明、SHA-256 核对命令与 SmartScreen 提示说明 |
 | [上手指南](docs/QUICKSTART.md) | 首次安装、第三方 API / 本地模型 / Magpie 配置与第一个课题练习 |
 | [功能介绍](docs/FEATURES.md) | 研究对话、文献检索与 PDF 阅读、项目管理、论文写作、本地 R 分析与技能/连接器边界 |
 | [Magpie 使用说明](docs/MAGPIE.md) | 外置本机 Magpie 的连接步骤、能力边界、费用说明与故障排查 |
@@ -153,9 +151,9 @@ R 分析调用您电脑上安装的本机 R 环境执行脚本（可在应用内
 | [常见问题](docs/FAQ.md) | 免费机制、离线边界、模型切换、期刊指标与备份迁移答疑 |
 | [问题反馈](SUPPORT.md) | 问题单提交建议、脱敏检查清单与客服联系渠道 |
 | [使用与版权说明](COPYRIGHT.md) | 免费使用与闭源版权边界说明 |
-| [用户协议](USER_AGREEMENT.md) | 闭源免费桌面版正式用户协议（2026年11月23日生效） |
+| [用户协议](USER_AGREEMENT.md) | 闭源免费桌面版正式用户协议 |
 | [隐私政策](PRIVACY_POLICY.md) | 本机资料存储、联网范围、第三方服务与个人信息保护说明 |
 
 ---
 
-清禾可研（ScholarClue）定位为医学科研辅助工具；研究设计、数据质量、统计结论、文献引用与最终稿件仍需由研究者亲自核对。
+银杏可研（ScholarClue）定位为医学科研辅助工具；研究设计、数据质量、统计结论、文献引用与最终稿件仍需由研究者亲自核对。
