@@ -9,7 +9,7 @@
 | 平台 | 适用说明 | 安装包文件名 | 字节数 | 签名与校验状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
 | **macOS Apple 芯片（`arm64`）** | Apple Silicon Mac（M1–M4，macOS 12.0+） | `ginkgo-0.1.4-mac-arm64.dmg` | `249,302,787` | Developer ID 签名 + Apple 公证 | [直接下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.4/ginkgo-0.1.4-mac-arm64.dmg) |
-| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位），支持自定义安装目录 | `ginkgo-0.1.4-win-x64.exe` | `213,452,628` | 未做 Windows 代码签名（见下方提醒） | [直接下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.4/ginkgo-0.1.4-win-x64.exe) |
+| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位），支持自定义安装目录 | `ginkgo-0.1.4-win-x64.exe` | `213,465,386` | 未做 Windows 代码签名（见下方提醒） | [直接下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.4/ginkgo-0.1.4-win-x64.exe) |
 
 ## SHA-256 校验值
 
@@ -17,7 +17,7 @@ Release 附件中同时提供 `ginkgo-0.1.4-mac-arm64.dmg.sha256` 与 `ginkgo-0.
 
 ```text
 999ef75498162299eb8d91e4889c81e139c86d73cca76d1d1f78f304e4465b9e  ginkgo-0.1.4-mac-arm64.dmg
-f8abaaccf38cfd042264138296b0323273f91678606559c633385f355cb06461  ginkgo-0.1.4-win-x64.exe
+28464379577a5d0df5f23b922ed9769d04e8c8a8363f92c058d48845ab640b90  ginkgo-0.1.4-win-x64.exe
 ```
 
 核对命令示例：
