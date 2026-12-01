@@ -3,7 +3,7 @@
 > **Medical Research Desktop Workbench · Local-First · Free & No Login Required**  
 > **官方网站**：[scholarclue.com](https://scholarclue.com/)（[关于银杏可研](https://scholarclue.com/about.html)）｜**正式安装包**：[GitHub Releases (v0.1.4)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.4)｜**支持平台**：macOS（Apple Silicon `arm64`）& Windows `x64`（Intel Mac 可继续使用 `v0.1.3`）
 
-**银杏可研**（原名：清禾可研；英文品牌名：**ScholarClue**）是由四川孟德智达智能科技有限公司推出的**医学科研桌面工作台**，围绕课题将 **PubMed / Semantic Scholar 文献检索、影响因子/JCR 指标查询、本地 PDF 阅读、课题资料管理、本机 R 语言统计分析与论文辅助写作**整合在同一个桌面工作空间中。
+**银杏可研**（原名：清禾可研；英文品牌名：**ScholarClue**）是作者推出的**医学科研桌面工作台**，围绕课题将 **PubMed / Semantic Scholar 文献检索、影响因子/JCR 指标查询、本地 PDF 阅读、课题资料管理、本机 R 语言统计分析与论文辅助写作**整合在同一个桌面工作空间中。
 
 - **品牌更名与消歧说明**：自 `v0.1.4` 起，产品中文名由“清禾可研”正式升级为**银杏可研**（英文名保持 **ScholarClue**，老用户升级后原有本机项目与数据完整保留）。银杏可研是服务于医学与生物医学研究者的桌面科研软件，**不是**工程可行性研究报告（工程可研）编制机构，也不提供投资立项咨询服务。
 - **免费与分发边界**：桌面软件本体**免费使用、免注册登录、源码闭源**；AI 功能由用户自行连接第三方云端模型、本机 Magpie 模型网关或本地部署模型（第三方服务可能按各自规则收费）。本资料库提供公开使用指南、科研工作流说明、问题反馈与正式安装包（Releases 附件），不包含应用源码。
