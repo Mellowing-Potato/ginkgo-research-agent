@@ -1,37 +1,37 @@
 # 银杏可研下载说明
 
-银杏可研（原名：清禾可研 / ScholarClue）闭源免费版现已发布 **`v0.1.5`（Windows `x64`）**，通过本资料库的 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.5) 与官方飞书云盘镜像提供下载。
+银杏可研（原名：清禾可研 / ScholarClue）闭源免费版现已发布 **`v0.1.5`（macOS `arm64` & Windows `x64`）**，通过本资料库的 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.5) 与官方飞书云盘镜像提供下载。
 
+- **macOS Apple Silicon（`arm64`）**：已发布最新 **`v0.1.5`** 安装包（Developer ID 签名 + Apple 公证与装订，支持从 `v0.1.4` / `v0.1.3` 直接覆盖安装，原有本机研究资料保持兼容）。
 - **Windows `x64`**：已发布最新 **`v0.1.5`** 安装包（支持从 `v0.1.4` / `v0.1.3` 直接覆盖安装，原有本机研究资料保持兼容）。
-- **macOS Apple Silicon（`arm64`）**：`v0.1.5` 将在完成签名与 Apple 公证后补充上传；当前请使用 [v0.1.4](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.4) 中的 `ginkgo-0.1.4-mac-arm64.dmg`。
 - **Intel 芯片 Mac（`x64`）**：可继续使用 [v0.1.3](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.3) 中的 `qinghe-0.1.3-mac-x64.dmg`。
 
 ## 平台与架构
 
 | 平台 | 适用说明 | 当前最新安装包 | 字节数 | 签名与校验状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
+| **macOS Apple 芯片（`arm64`）** | Apple Silicon Mac（M1–M4，macOS 12.0+） | `ginkgo-0.1.5-mac-arm64.dmg` | `236,007,699` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.5/ginkgo-0.1.5-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/J7c3bFzrKoRVcyxKcIZcVTWWnff) |
 | **Windows 64 位（`x64`）** | Windows 10 / 11（64 位），支持自定义安装目录 | `ginkgo-0.1.5-win-x64.exe` | `213,478,025` | 未做 Windows 代码签名（见下方提醒） | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.5/ginkgo-0.1.5-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/Yb05bnlBjoqUKMxwA2DczyDRnGc) |
-| **macOS Apple 芯片（`arm64`）** | Apple Silicon Mac（M1–M4，macOS 12.0+） | `ginkgo-0.1.4-mac-arm64.dmg`（`v0.1.5` 待补充） | `249,302,787` | Developer ID 签名 + Apple 公证 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.4/ginkgo-0.1.4-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/R3Pobuxfgoa31nxtKBScYNQdnNh) |
 
 ## SHA-256 校验值
 
 Release 附件中同时提供对应的 `.sha256` 校验文件：
 
 ```text
+c032ac8c32df137e562d5189f0e133954cdc30afec034868db925f1bd97a447e  ginkgo-0.1.5-mac-arm64.dmg
 80098e55fc28c95ef7a6e27109181233a9bfcff587ea06eda476464838d6288f  ginkgo-0.1.5-win-x64.exe
-999ef75498162299eb8d91e4889c81e139c86d73cca76d1d1f78f304e4465b9e  ginkgo-0.1.4-mac-arm64.dmg
 ```
 
 核对命令示例：
+- **macOS**：`shasum -a 256 ginkgo-0.1.5-mac-arm64.dmg`
 - **Windows (PowerShell)**：`Get-FileHash .\ginkgo-0.1.5-win-x64.exe -Algorithm SHA256`
-- **macOS**：`shasum -a 256 ginkgo-0.1.4-mac-arm64.dmg`
 
 ## 获取和安装
 
 安装包通过 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 中的独立附件与官方飞书云盘分发。GitHub 自动生成的资料库 `Source code (zip / tar.gz)` 只包含这里的说明文档，不是银杏可研安装包。
 
+- **macOS**：打开 `ginkgo-0.1.5-mac-arm64.dmg` 镜像，将“银杏可研”拖入 `Applications`（应用程序）文件夹即可。旧版“清禾可研.app”可在确认数据正常后移除。
 - **Windows**：双击 `ginkgo-0.1.5-win-x64.exe`，按安装向导选择安装目录完成安装（覆盖安装不会删除原有本机研究资料）。
-- **macOS**：打开 `ginkgo-0.1.4-mac-arm64.dmg` 镜像，将“银杏可研”拖入 `Applications`（应用程序）文件夹即可。旧版“清禾可研.app”可在确认数据正常后移除。
 
 ### Windows 安全与签名提醒
 

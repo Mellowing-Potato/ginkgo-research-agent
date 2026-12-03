@@ -2,9 +2,9 @@
 
 本页说明银杏可研（原名：清禾可研 / ScholarClue）闭源免费版的功能变化。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
 
-## 0.1.5（2026-12-02）
+## 0.1.5（2026-12-02 / 2026-12-03）
 
-> 本次版本先在 Releases 提供 **Windows `x64`（`ginkgo-0.1.5-win-x64.exe`，未做代码签名）** 安装包；**macOS Apple Silicon（`arm64`）** 将在完成签名与 Apple 公证后补充上传。老用户覆盖安装后原有本机项目与数据保持兼容。
+> 本次版本已在 Releases 提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.5-win-x64.exe`，未做代码签名）** 安装包；老用户覆盖安装后原有本机项目与数据保持兼容。Intel Mac 用户可继续使用 `v0.1.3`。
 
 - **免登录匿名在线反馈与崩溃一键上报**：
   - 无需注册或登录，应用内直接支持研究对话、论文工作区、独立任务与全局入口的在线问题反馈及回复点赞/点踩；支持自动截屏上传、详情回读、补充说明、附件删除、撤回/重开，以及团队回复自动提醒与已读状态同步。
