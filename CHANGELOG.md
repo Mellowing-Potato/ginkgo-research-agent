@@ -2,6 +2,22 @@
 
 本页说明银杏可研（原名：清禾可研 / ScholarClue）闭源免费版的功能变化。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
 
+## 0.1.6（2026-12-04 / 2026-12-05）
+
+> 本次版本提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.6-win-x64.exe`，未做代码签名）** 安装包；Intel Mac 用户可继续使用 `v0.1.3`。
+> **目录变更提醒**：自 `v0.1.6` 起，本机应用数据目录统一为 `ginkgo`（不再自动读取旧版 `qinghe` 目录中的本机资料），老用户升级前请先通过 **设置 → 数据管理** 完成备份。
+
+- **聊天框执行权限体系重构（三档：`执行前询问` / `自动批准` / `完整访问`）**：
+  - 全新紧凑卡片式权限 Popover，支持图标、单行说明、`来自设置` 标识以及一键设为新对话默认。
+  - 新增对话内联审批卡片（支持「允许本次」「切换模式并继续」「拒绝」）、工具步骤权限徽章，以及「设置 → 本地文件访问」权限执行记录。
+  - 补齐文献检索、Word/Markdown/Artifact 导出、AI 生图、R 活页簿转换、粘贴本机路径与 MCP `autoApprove` 优先级校验，并打通后台持久任务挂起审批。
+- **Magpie 多模态路由与联网搜索**：
+  - 支持本机 Magpie 识图/生图等多模态路由，新增 `web.search` 联网搜索工具，并加固大图片处理崩溃防护。
+- **对话体验与并发安全**：
+  - 回合进行中保留输入框草稿与粘贴图片；加固安全策略与 MCP 运行时并发边界。
+- **应用标识与数据目录统一为 `ginkgo`**：
+  - 应用 `appId`（`com.ginkgo.app`）、包名、系统钥匙串命名空间及本机数据目录（macOS `~/Library/Application Support/ginkgo`、Windows `%APPDATA%\ginkgo`、`~/Documents/ginkgo`）全部统一为 `ginkgo`。
+
 ## 0.1.5（2026-12-02 / 2026-12-03）
 
 > 本次版本已在 Releases 提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.5-win-x64.exe`，未做代码签名）** 安装包；老用户覆盖安装后原有本机项目与数据保持兼容。Intel Mac 用户可继续使用 `v0.1.3`。
