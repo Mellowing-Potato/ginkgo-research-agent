@@ -4,7 +4,7 @@
 
 ## 0.1.7（2026-12-06）
 
-> 本次版本先行提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 安装包；Windows `x64` 安装包将随后补充上传（Windows 用户暂可继续使用 `v0.1.6`，Intel Mac 用户可继续使用 `v0.1.3`）。
+> 本次版本同步提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.7-win-x64.exe`，未做代码签名）** 安装包；Intel Mac 用户可继续使用 `v0.1.3`。
 
 - **取消第三方、千问 Token Plan、Magpie 与本地模型的人为长文与 Token 限制**：
   - 移除面向用户回答的人为 `max_tokens: 8192` 与本地模型 `contextWindow / 4` 截断（千问/Token Plan、Magpie、本地 Ollama、OpenAI 等 OpenAI 兼容接口不再发送人为输出上限，Anthropic / 官方 DeepSeek / 智谱 / Google / Moonshot 直接使用模型完整原生 `maxOutput`），并修复挂附件在未知窗口下将 `maxTokens` 压低至 `4096` 的问题。
