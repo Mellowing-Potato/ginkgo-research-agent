@@ -2,6 +2,20 @@
 
 本页说明银杏可研（原名：清禾可研 / ScholarClue）闭源免费版的功能变化。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
 
+## 0.1.7（2026-12-06）
+
+> 本次版本先行提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 安装包；Windows `x64` 安装包将随后补充上传（Windows 用户暂可继续使用 `v0.1.6`，Intel Mac 用户可继续使用 `v0.1.3`）。
+
+- **取消第三方、千问 Token Plan、Magpie 与本地模型的人为长文与 Token 限制**：
+  - 移除面向用户回答的人为 `max_tokens: 8192` 与本地模型 `contextWindow / 4` 截断（千问/Token Plan、Magpie、本地 Ollama、OpenAI 等 OpenAI 兼容接口不再发送人为输出上限，Anthropic / 官方 DeepSeek / 智谱 / Google / Moonshot 直接使用模型完整原生 `maxOutput`），并修复挂附件在未知窗口下将 `maxTokens` 压低至 `4096` 的问题。
+  - 取消第三方云端、千问 Token Plan、Magpie 与本地模型的单任务累计 Token 预算硬拦截（不再误报“已达到本任务的累计 token 预算”），并取消客户端按粗估字节数提前拒发请求的上下文拦截；未知窗口模型首轮附件预算兜底由 `8192` 提升至 `131,072`。
+  - 完善任务摘要卡停止原因展示，并在任务详情与资源设置中明确标注累计 Token 不设限。
+- **修复诊断资料导出体验与路径文案**：
+  - 修正界面中残留的 `文档 / qinghe / Diagnostics`（及 `Audit`）文案为实际导出目录 `文档 / ginkgo / Diagnostics`（及 `Audit`）。
+  - 将导出成功提示移至顶部工具栏紧下方并显示具体文件名，消除按钮闪灰抖动与无反馈重复点击问题；新增「打开所在文件夹」按钮，一键定位已导出的诊断文件。
+- **修复 Windows 深色模式窗口标题栏**：
+  - 同步主窗口背景色与 Windows `titleBarOverlay` 调色板，随浅色/深色主题及页面区域实时切换，修复深色模式下右上角窗口控制按钮白底违和问题。
+
 ## 0.1.6（2026-12-04 / 2026-12-05）
 
 > 本次版本提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.6-win-x64.exe`，未做代码签名）** 安装包；Intel Mac 用户可继续使用 `v0.1.3`。
