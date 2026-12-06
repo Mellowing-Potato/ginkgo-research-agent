@@ -75,7 +75,7 @@ flowchart LR
 
 | 平台与芯片 | 适用系统 | 安装包文件名 | 字节数 | 签名状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
-| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.7-mac-arm64.dmg` | `236,327,194` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.7/ginkgo-0.1.7-mac-arm64.dmg) |
+| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.7-mac-arm64.dmg` | `236,327,194` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.7/ginkgo-0.1.7-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/EEUfb51hroGfaYxI6bYclNB3nDb) |
 | **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `ginkgo-0.1.6-win-x64.exe`（`v0.1.7` 待补充） | `213,440,407` | 未做 Windows 代码签名（见下方说明） | [GitHub 下载 (v0.1.6)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.6/ginkgo-0.1.6-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/Kdu9bRcFRoKCNZxC1NVcTxsKnuh?from=from_copylink) |
 
 ### 文件校验（SHA-256）
