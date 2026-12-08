@@ -1,7 +1,7 @@
 # 银杏可研 ScholarClue — 面向医学研究者的本地优先科研工作台
 
 > **Medical Research Desktop Workbench · Local-First · Free & No Login Required**  
-> **官方网站**：[scholarclue.com](https://scholarclue.com/)（[关于银杏可研](https://scholarclue.com/about.html)）｜**正式安装包**：[GitHub Releases (v0.1.7)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.7)｜**支持平台**：macOS Apple Silicon `arm64` & Windows `x64`（`v0.1.7`；Intel Mac 可继续使用 `v0.1.3`）
+> **官方网站**：[scholarclue.com](https://scholarclue.com/)（[关于银杏可研](https://scholarclue.com/about.html)）｜**正式安装包**：[GitHub Releases (v0.1.8)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.8)｜**支持平台**：macOS Apple Silicon `arm64`（`v0.1.8`）& Windows `x64`（当前 `v0.1.7`，`v0.1.8` 待补充；Intel Mac 可继续使用 `v0.1.3`）
 
 **银杏可研**（原名：清禾可研；英文品牌名：**ScholarClue**）是作者推出的**医学科研桌面工作台**，围绕课题将 **PubMed / Semantic Scholar 文献检索、影响因子/JCR 指标查询、本地 PDF 阅读、课题资料管理、本机 R 语言统计分析与论文辅助写作**整合在同一个桌面工作空间中。
 
@@ -65,25 +65,25 @@ flowchart LR
 
 ---
 
-## 三、下载与安装（v0.1.7）
+## 三、下载与安装（v0.1.8）
 
-请从本资料库的 **[GitHub Releases (v0.1.7)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.7)** 下载最新安装包。
+请从本资料库的 **[GitHub Releases (v0.1.8)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.8)** 下载最新安装包。
 
-> **注意**：GitHub 自动生成的 `Source code (zip / tar.gz)` 只包含本资料库的说明文档，**不是**银杏可研桌面安装包。当前 **`v0.1.7`** 同步发布 **macOS Apple Silicon（`arm64`）** 与 **Windows 64 位（`x64`）** 正式安装包；Intel 芯片 Mac（`x64`）用户可继续使用 [v0.1.3](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.3) 中的 `qinghe-0.1.3-mac-x64.dmg`。
+> **注意**：GitHub 自动生成的 `Source code (zip / tar.gz)` 只包含本资料库的说明文档，**不是**银杏可研桌面安装包。当前 **`v0.1.8`** 已先行发布 **macOS Apple Silicon（`arm64`）** 正式安装包；Windows `x64` `v0.1.8` 安装包将随后补充上传（Windows 用户暂可继续使用 [v0.1.7](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.7) 中的 `ginkgo-0.1.7-win-x64.exe`）；Intel 芯片 Mac（`x64`）用户可继续使用 [v0.1.3](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.3) 中的 `qinghe-0.1.3-mac-x64.dmg`。
 >
 > **数据目录提醒（自 `v0.1.6` 起）**：本机应用数据目录统一为 `ginkgo`（macOS：`~/Library/Application Support/ginkgo`；Windows：`%APPDATA%\ginkgo`），从 `v0.1.5` 及更早版本升级前请先在旧版 **设置 → 数据管理** 完成备份。
 
 | 平台与芯片 | 适用系统 | 安装包文件名 | 字节数 | 签名状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
-| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.7-mac-arm64.dmg` | `236,327,194` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.7/ginkgo-0.1.7-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/EEUfb51hroGfaYxI6bYclNB3nDb) |
-| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `ginkgo-0.1.7-win-x64.exe` | `213,453,313` | 未做 Windows 代码签名（见下方说明） | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.7/ginkgo-0.1.7-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/OGDAbOddfocyBex5dixcbTlknmn?from=from_copylink) |
+| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.8-mac-arm64.dmg` | `235,857,277` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.8/ginkgo-0.1.8-mac-arm64.dmg) |
+| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `ginkgo-0.1.7-win-x64.exe`（`v0.1.8` 待补充） | `213,453,313` | 未做 Windows 代码签名（见下方说明） | [GitHub 下载 (v0.1.7)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.7/ginkgo-0.1.7-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/OGDAbOddfocyBex5dixcbTlknmn?from=from_copylink) |
 
 ### 文件校验（SHA-256）
 
 Releases 附件同时提供 `.sha256` 校验文件，安装前建议核对完整性：
 
 ```text
-66fa951bf540611db0aebde5b0eeeeafa4015a3b4dd512544a7aa9d60ea2cd73  ginkgo-0.1.7-mac-arm64.dmg
+b7ccf75eba5c7964dc73cc213e660d8e921b49f9a1fc1ac0173aafd4d7cbfa3d  ginkgo-0.1.8-mac-arm64.dmg
 6c93d46b68d9abb56170125484d22ccf096c54d8a30add5ff6e320e9edf259f4  ginkgo-0.1.7-win-x64.exe
 ```
 
