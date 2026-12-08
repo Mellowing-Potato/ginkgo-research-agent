@@ -44,7 +44,7 @@ Magpie 连接使用单独的两步操作：“保存连接”保存地址，选�
 
 ## 如何获取正式安装包
 
-正式闭源安装包通过本资料库的 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/latest) 附件与官方飞书云盘分发。当前最新 **`v0.1.8`** 已先行提供 **macOS Apple 芯片（`arm64`，Developer ID 签名与 Apple 公证）** 安装包，Windows x64 `v0.1.8` 将随后补充上传（Windows 用户暂可继续使用 `v0.1.7`，Intel Mac 用户可继续使用 `v0.1.3`）；具体文件名、SHA-256 校验值与 Windows SmartScreen 说明见[下载说明](DOWNLOADS.md)。请勿把 GitHub 自动生成的 `Source code` 压缩包当作桌面安装包。
+正式闭源安装包通过本资料库的 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/latest) 附件与官方飞书云盘分发。当前最新 **`v0.1.8`** 已同步提供 **macOS Apple 芯片（`arm64`，Developer ID 签名与 Apple 公证）** 与 **Windows 64 位（`x64`，未做代码签名）** 安装包（Intel Mac 用户可继续使用 `v0.1.3`）；具体文件名、SHA-256 校验值与 Windows SmartScreen 说明见[下载说明](DOWNLOADS.md)。请勿把 GitHub 自动生成的 `Source code` 压缩包当作桌面安装包。
 
 ## 卸载是否会删除全部资料
 

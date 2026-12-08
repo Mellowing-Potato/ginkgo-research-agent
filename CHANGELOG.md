@@ -4,7 +4,7 @@
 
 ## 0.1.8（2026-12-08）
 
-> 本次版本先行提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 安装包；Windows `x64` 安装包将随后补充上传（Windows 用户暂可继续使用 `v0.1.7`，Intel Mac 用户可继续使用 `v0.1.3`）。
+> 本次版本同步提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.8-win-x64.exe`，未做代码签名）** 安装包；Intel Mac 用户可继续使用 `v0.1.3`。
 
 - **文献检索全链路收敛、核验与路由稳定性修复**：
   - 将文献检索收敛至持久化对话右侧工作区并将文献库归属项目维度；修复直连 PubMed / Semantic Scholar 检索因主进程核验未读取原生检索会话而误报“任务仍有缺失、变化或未核验的交付”的根因，统一行动能力映射注册表并补齐批量入库权威回执。
