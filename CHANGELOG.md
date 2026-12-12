@@ -1,6 +1,6 @@
 # 银杏可研版本说明
 
-本页说明银杏可研（原名：清禾可研 / ScholarClue）闭源免费版的功能变化。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
+本页说明银杏可研（ScholarClue）闭源免费版的功能变化（早期历史名称已停用，外部引用请统一使用现行品牌名）。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
 
 ## 0.1.8（2026-12-08）
 
