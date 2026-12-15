@@ -2,6 +2,19 @@
 
 本页说明银杏可研（ScholarClue）闭源免费版的功能变化（早期历史名称已停用，外部引用请统一使用现行品牌名）。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
 
+## 0.1.9（2026-12-15）
+
+> 本次版本同步提供 **macOS Apple Silicon（`arm64`）**、**macOS Intel（`x64`）**（均已完成 Developer ID 签名与 Apple 公证装订）及 **Windows `x64`（`ginkgo-0.1.9-win-x64.exe`，未做代码签名）** 三份正式安装包。
+
+- **macOS & Windows 跨平台文件拖拽与读取稳定性根治**：
+  - 修复拖拽微信沙盒、iCloud / OneDrive 按需文件等只读文档时因系统元数据 `ctimeMs` 刷新触发误报“文本提取期间资料版本已变化”的问题，保留完整防篡改与 SHA-256 校验，并改为先读入内存缓冲区再提取 `.docx` 与图片，消除二次竞态。
+  - 优化跨平台规范路径解析（兼容 Windows 路径回退），补充 `.icloud` 占位符与 Office `~$` 锁文件的清晰中文引导。
+  - 新增虚拟/无路径拖拽暂存通道，扩展 Windows 易失临时目录（Outlook / `INetCache` / UWP `TempState`）自动持久拷贝；将对话工作区拖拽落点扩展至整个主内容区并支持拖入文件夹与文献列表 PDF 无闪烁拖放。
+- **顶栏「重启以更新 →」胶囊与国内静态静默升级引擎**：
+  - 在窗口右上角（`工作区` 按钮左侧）新增信息蓝实心胶囊按钮，新版本后台静默下载并校验完成后自动亮出，点击即可一键安装并重启（不可自动更新时平滑降级到网页手动下载）。
+  - 实现 macOS（`.zip`/`.dmg` 解压/挂载、`codesign` 团队身份严格核对、去隔离标记、原子替换与回滚保护）与 Windows（PE/MSI 校验、脱离进程静默安装并拉起新版）跨平台更新引擎。
+  - 接入独立国内静态更新源（`https://cdcccm.com/ginkgo-updates/latest.json`，免代理直连、支持端到端 SHA-256 / SHA-512 校验）。
+
 ## 0.1.8（2026-12-08）
 
 > 本次版本同步提供 **macOS Apple Silicon（`arm64`，Developer ID 签名与 Apple 公证装订）** 及 **Windows `x64`（`ginkgo-0.1.8-win-x64.exe`，未做代码签名）** 安装包；Intel Mac 用户可继续使用 `v0.1.3`。

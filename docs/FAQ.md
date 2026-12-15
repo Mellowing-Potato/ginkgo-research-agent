@@ -48,7 +48,7 @@ Magpie 是本机模型转接网关，实际推理由它所连接的上游服务�
 
 ## 如何获取正式安装包？
 
-正式闭源安装包通过本仓库的 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.8) 附件与官方飞书云盘分发。当前最新正式版本为 **`v0.1.8`**（2026-12-08），已同步提供 **macOS Apple 芯片（`arm64`，Developer ID 签名与 Apple 公证）** 与 **Windows 64 位（`x64`，未做代码签名）** 安装包；具体文件名、SHA-256 校验值与 Windows SmartScreen 说明见[下载说明](DOWNLOADS.md)。请勿把 GitHub 自动生成的 `Source code` 压缩包当作桌面安装包。
+正式闭源安装包通过本仓库的 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.9) 附件、国内高速直链（`cdcccm.com`）与官方飞书云盘分发。当前最新正式版本为 **`v0.1.9`**（2026-12-15），已同步提供 **macOS Apple 芯片（`arm64`）**、**macOS Intel 芯片（`x64`）**（均已完成 Developer ID 签名与 Apple 公证）与 **Windows 64 位（`x64`，未做代码签名）** 安装包；具体文件名、SHA-256 校验值与 Windows SmartScreen 说明见[下载说明](DOWNLOADS.md)。请勿把 GitHub 自动生成的 `Source code` 压缩包当作桌面安装包。
 
 ## 卸载是否会删除全部资料？
 
