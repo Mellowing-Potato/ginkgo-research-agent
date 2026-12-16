@@ -12,7 +12,7 @@
 
 | 平台 | 适用说明 | 当前最新安装包 | 字节数 | 签名与校验状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
-| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位），支持自定义安装目录 | `ginkgo-0.2.0-win-x64.exe`（`v0.2.0` 最新） | `211,054,495` | 未做 Windows 代码签名（见下方提醒） | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.2.0/ginkgo-0.2.0-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/YO6ZbWG2ko0LwhxSo5Pcw7fhnLf) |
+| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位），支持自定义安装目录 | `ginkgo-0.2.0-win-x64.exe`（`v0.2.0` 最新） | `211,054,495` | 未做 Windows 代码签名（见下方提醒） | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.2.0/ginkgo-0.2.0-win-x64.exe)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.2.0-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/YO6ZbWG2ko0LwhxSo5Pcw7fhnLf) |
 | **macOS Apple 芯片（`arm64`）** | Apple Silicon Mac（M1–M4，macOS 12.0+） | `ginkgo-0.1.9-mac-arm64.dmg`（`v0.2.0` 待补充） | `229,045,165` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载 (v0.1.9)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-mac-arm64.dmg)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/RDHUb7vNhoSmTtxC9llcxlw7n8e) |
 | **macOS Intel 芯片（`x64`）** | Intel Mac（macOS 12.0+） | `ginkgo-0.1.9-mac-x64.dmg`（`v0.2.0` 待补充） | `236,330,835` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载 (v0.1.9)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-mac-x64.dmg)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-mac-x64.dmg)｜[飞书云盘](https://my.feishu.cn/file/Vgagb1vZaoh6CSxXePmc0mqMnsD) |
 
