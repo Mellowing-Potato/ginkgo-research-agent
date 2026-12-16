@@ -1,7 +1,7 @@
 # 银杏可研（ScholarClue）— 面向医学研究者的本地优先科研工作台
 
-> **当前最新正式版本**：**`v0.1.9`**（发布于 `2026-12-15`）｜**支持平台**：macOS Apple Silicon `arm64` & Intel `x64`（`v0.1.9`）& Windows 10/11 `x64`（`v0.1.9`）  
-> **官方网站**：[https://scholarclue.com](https://scholarclue.com/)（[产品说明](https://scholarclue.com/about.html)｜[客户端下载](https://scholarclue.com/download.html)）｜**正式安装包**：[GitHub Releases (v0.1.9)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.9)
+> **当前最新正式版本**：**`v0.2.0`**（Windows `x64` 先行发布于 `2026-12-16`；macOS 双架构当前为 `v0.1.9`）  
+> **官方网站**：[https://scholarclue.com](https://scholarclue.com/)（[产品说明](https://scholarclue.com/about.html)｜[客户端下载](https://scholarclue.com/download.html)）｜**正式安装包**：[GitHub Releases (v0.2.0)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.2.0)
 >
 > **仓库性质重要声明**：**本仓库用于发布公开文档与安装包，银杏可研（ScholarClue）客户端为闭源免费软件，非开源代码仓库。** GitHub 自动生成的 `Source code (zip / tar.gz)` 仅包含本仓库的说明文档，不是桌面安装包，也不包含应用源代码。
 
@@ -69,29 +69,29 @@ flowchart LR
 
 ---
 
-## 三、下载与安装（当前最新版本 v0.1.9，2026-12-15）
+## 三、下载与安装（当前最新版本 v0.2.0，2026-12-16）
 
-请从本仓库的 **[GitHub Releases (v0.1.9)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.9)**、国内高速直链（`cdcccm.com`）、官方飞书云盘或官网 [下载页](https://scholarclue.com/download.html) 获取正式闭源安装包。
+请从本仓库的 **[GitHub Releases (v0.2.0)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.2.0)**、官方飞书云盘或官网 [下载页](https://scholarclue.com/download.html) 获取正式闭源安装包。
 
-> **重要提醒**：GitHub 自动生成的 `Source code (zip / tar.gz)` 只包含本仓库的说明文档，**不是**银杏可研桌面安装包，本仓库亦非开源代码仓。当前 **`v0.1.9`**（2026-12-15）同步发布 **macOS Apple Silicon（`arm64`）**、**macOS Intel（`x64`）** 与 **Windows 64 位（`x64`）** 正式安装包；安装 `v0.1.9` 后，后续新版本支持后台静默下载与窗口右上角「重启以更新 →」一键升级。
+> **重要提醒**：GitHub 自动生成的 `Source code (zip / tar.gz)` 只包含本仓库的说明文档，**不是**银杏可研桌面安装包，本仓库亦非开源代码仓。当前 **`v0.2.0`**（2026-12-16）先行发布 **Windows 64 位（`x64`）** 正式安装包；macOS Apple Silicon（`arm64`）与 Intel（`x64`）`v0.2.0` 将随后补充上传，macOS 用户当前可继续下载使用 [v0.1.9](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/tag/v0.1.9) 公证分发包。
 
 | 平台与芯片 | 适用系统 | 安装包文件名 | 字节数 | 签名状态 | 下载入口 |
 | --- | --- | --- | ---: | --- | --- |
-| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.9-mac-arm64.dmg` | `229,045,165` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-mac-arm64.dmg)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/RDHUb7vNhoSmTtxC9llcxlw7n8e) |
-| **macOS Intel 芯片（`x64`）** | Intel Mac，macOS 12.0+ | `ginkgo-0.1.9-mac-x64.dmg` | `236,330,835` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-mac-x64.dmg)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-mac-x64.dmg)｜[飞书云盘](https://my.feishu.cn/file/Vgagb1vZaoh6CSxXePmc0mqMnsD) |
-| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `ginkgo-0.1.9-win-x64.exe` | `208,452,935` | 未做 Windows 代码签名（见下方说明） | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-win-x64.exe)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/ZGyAbedy4obUpjxQiMWcpauqnye) |
+| **Windows 64 位（`x64`）** | Windows 10 / 11（64 位） | `ginkgo-0.2.0-win-x64.exe`（`v0.2.0` 最新） | `211,054,495` | 未做 Windows 代码签名（见下方说明） | [GitHub 下载](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.2.0/ginkgo-0.2.0-win-x64.exe)｜[飞书云盘](https://my.feishu.cn/file/YO6ZbWG2ko0LwhxSo5Pcw7fhnLf) |
+| **macOS Apple 芯片（`arm64`）** | Apple Silicon（M1–M4），macOS 12.0+ | `ginkgo-0.1.9-mac-arm64.dmg`（`v0.2.0` 待补充） | `229,045,165` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载 (v0.1.9)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-mac-arm64.dmg)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-mac-arm64.dmg)｜[飞书云盘](https://my.feishu.cn/file/RDHUb7vNhoSmTtxC9llcxlw7n8e) |
+| **macOS Intel 芯片（`x64`）** | Intel Mac，macOS 12.0+ | `ginkgo-0.1.9-mac-x64.dmg`（`v0.2.0` 待补充） | `236,330,835` | Developer ID 签名 + Apple 公证与装订 | [GitHub 下载 (v0.1.9)](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases/download/v0.1.9/ginkgo-0.1.9-mac-x64.dmg)｜[国内直链](https://cdcccm.com/ginkgo-updates/ginkgo-0.1.9-mac-x64.dmg)｜[飞书云盘](https://my.feishu.cn/file/Vgagb1vZaoh6CSxXePmc0mqMnsD) |
 
 ### 文件校验（SHA-256）
 
-Releases 附件及静态更新清单（[latest.json](https://cdcccm.com/ginkgo-updates/latest.json)）同时提供完整校验信息，安装前建议核对完整性：
+Releases 附件同时提供 `.sha256` 校验文件，安装前建议核对完整性：
 
 ```text
+3f7b3e261458254b3316e2605281eeb8702c8192f1ef075ecb83d074fd7d72fc  ginkgo-0.2.0-win-x64.exe
 9fec8b4c1259cda8a42791252269733767bf024edf1e1d6e44bf9b61aff09ddb  ginkgo-0.1.9-mac-arm64.dmg
 8bc6e479fd052a7e8ce781daea4038b7e237c8c11a1c747663ed6fc3e46b3df7  ginkgo-0.1.9-mac-x64.dmg
-6be33706714a71e749e8e408db9ed890158a3ae4b233c6ec05152b350ed445a9  ginkgo-0.1.9-win-x64.exe
 ```
 
-> **Windows 安装提醒**：当前 `ginkgo-0.1.9-win-x64.exe` 未做 Windows 代码签名，下载或安装时系统可能显示 Edge 提醒或 SmartScreen“Windows 已保护你的电脑 / 未知发布者”提示。请先确认文件来自本仓库 Releases、官方国内直链（`cdcccm.com`）或官方飞书链接且 SHA-256 校验一致，再按需放行安装；完整校验与安装指引见 [下载说明](docs/DOWNLOADS.md)。
+> **Windows 安装提醒**：当前 `ginkgo-0.2.0-win-x64.exe` 未做 Windows 代码签名，下载或安装时系统可能显示 Edge 提醒或 SmartScreen“Windows 已保护你的电脑 / 未知发布者”提示。请先确认文件来自本仓库 Releases 或官方飞书链接且 SHA-256 校验一致，再按需放行安装；完整校验与安装指引见 [下载说明](docs/DOWNLOADS.md)。
 
 ---
 
