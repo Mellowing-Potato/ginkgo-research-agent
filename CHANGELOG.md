@@ -2,6 +2,24 @@
 
 本页说明银杏可研（ScholarClue）闭源免费版的功能变化（早期历史名称已停用，外部引用请统一使用现行品牌名）。当前可下载的安装包与校验信息以[下载说明](docs/DOWNLOADS.md)及 [GitHub Releases](https://github.com/Mellowing-Potato/ginkgo-research-agent/releases) 为准。
 
+## 0.3.0（2026-12-25）
+
+> 本次版本同步提供 **macOS Apple Silicon（`arm64`）**、**macOS Intel（`x64`）**（均已完成 Developer ID 签名与 Apple 公证装订）及 **Windows `x64`（`ginkgo-0.3.0-win-x64.exe`，未做代码签名）** 三份正式安装包。
+
+- **三维科研科普视频（Video Abstract）工作台与项目视觉资产库**：
+  - 支持从项目论文提取全文/摘要/图表或按研究主题生成结构化分镜脚本，默认采用离线 Three.js WebGL 三维解构舞台（覆盖 8 类医学科研场景，支持切换或降级 2D 矢量画布）。
+  - 支持从 PDF 阅读器框选裁切论文原图或生成 AI 医学插图绑定至分镜，接入系统语音、Magpie `/audio/speech` 及 OpenAI 兼容多引擎 TTS 分句配音与字幕对齐，导出 `.webm`、FFmpeg H.264 `.mp4` 与 `.srt` 字幕。
+  - 新增项目级视觉资产表与 `VisualAssets` 归档目录（新建备份子目录统一为 `ginkgo-backup-` 并兼容读取 `qinghe-backup-`）。
+- **双原生 AI 协议适配、Tool Search 按需工具发现与持久 Agent 运行时**：
+  - 新增 Anthropic Messages 与 OpenAI Responses 原生适配器、Prompt 缓存与本地/局域网 GPU 参数配置；上线 `tools.discover` 按需工具发现、对话执行中途打断并合并重跑，补齐 MCP Resources / Prompts / Elicitation 并同步 `@modelcontextprotocol/client 2.6.0` 与飞书 CLI 基线 `1.0.102`。
+- **医学引文撤稿核验、精读写作联动与投稿级多格式导出**：
+  - 新增 5 套医学期刊 CSL 引文样式引擎与 PubMed / Crossref 撤稿核验门禁；支持投稿级 `.docx` 原生三线表、PPTX 图表排版及 LaTeX / HTML / TXT 多格式导出（含「投稿纯净版」页脚开关），打通 PDF 精读批注与写作联动。
+- **R 4.5 实机加固、受管 Python 机器学习与沙箱化 MCP 微应用**：
+  - 修复 R `4.5.3` 实机环境下包安装作用域、正则反斜杠转义、`.rds` 预览及句柄释放等 4 项问题；合并 R 实时运行为单一主进程授权并拆分等待授权/运行中状态；新增受管 Python 机器学习环境与隔离沙箱 `McpAppSandboxHost`。
+- **全工作台 UI/UX 精修、分平台静默更新与隐私合规同步**：
+  - 修复深色松烟主题对比度与未注册变量问题，补齐 macOS 中文原生菜单与托盘行为、窄窗 PDF 阅读器按钮换行与伴读栏自适应抽屉、设置面板模块化引导，并同步隐私政策与用户协议。
+  - 自动更新支持分平台静态清单（`latest-mac.json` / `latest-win.json`）及 `latest.json` 回退；单轮对话附件上限提升至 15 个；升级依赖清零高危漏洞。
+
 ## 0.2.0（2026-12-16）
 
 > 本次版本先行提供 **Windows `x64`（`ginkgo-0.2.0-win-x64.exe`，未做代码签名）** 正式安装包；macOS Apple Silicon（`arm64`）与 Intel（`x64`）`v0.2.0` 安装包将随后补充（macOS 用户暂可继续使用 `v0.1.9`）。
